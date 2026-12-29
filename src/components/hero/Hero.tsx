@@ -31,7 +31,7 @@ export const Hero: React.FC = () => {
                 Sanjok <span className="text-blue-500">Subedi</span>
               </h1>
               <h2 className="text-lg sm:text-xl md:text-2xl font-semibold text-slate-200 pt-1">
-                Software Developer | Web &amp; Application Development
+                Mid-Level React Developer | 2D/3D Web &amp; Application Development
               </h2>
             </motion.div>
 
@@ -41,7 +41,7 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.4, delay: 0.1 }}
               className="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed"
             >
-              I build modern, responsive, and scalable web applications using technologies like React, Next.js, TypeScript, and Python. I enjoy solving problems and turning ideas into real products.
+              With 4+ years of experience, I build interactive 2D/3D data center visualizations, SCADA UIs, enterprise web applications, and WordPress websites using React, TypeScript, JavaScript, Java, and Python.
             </motion.p>
 
             {/* Action Buttons */}
@@ -149,8 +149,8 @@ export const Hero: React.FC = () => {
                 <div className="w-full h-full rounded-full overflow-hidden bg-[#070e1c] relative flex items-center justify-center">
                   <img
                     src="/images/avatar.jpg"
-                    alt="Sanjok Subedi - Software Developer"
-                    className="w-full h-full object-cover object-center scale-105 hover:scale-110 transition-transform duration-500"
+                    alt="Sanjok Subedi - Mid-Level React Developer"
+                    className="w-full h-full object-cover object-[50%_20%] scale-105 hover:scale-110 transition-transform duration-500"
                   />
                   {/* Subtle inner shadow overlay */}
                   <div className="absolute inset-0 rounded-full bg-gradient-to-t from-[#060c18]/40 via-transparent to-transparent pointer-events-none" />

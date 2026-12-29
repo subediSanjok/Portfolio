@@ -7,7 +7,6 @@ import {
   MessageSquare,
   Clock
 } from 'lucide-react';
-import confetti from 'canvas-confetti';
 import { GithubIcon, LinkedinIcon } from '../ui/Icons';
 
 interface ContactProps {
@@ -24,12 +23,12 @@ export const Contact: React.FC<ContactProps> = ({ onShowToast }) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
-  const emailAddress = 'sanjoksubedi1@gmail.com';
+  const emailAddress = 'sanjoksubedi70@gmail.com';
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(emailAddress);
     setCopiedEmail(true);
-    onShowToast('success', 'Email Copied!', 'sanjoksubedi1@gmail.com has been copied to your clipboard.');
+    onShowToast('success', 'Email Copied!', 'sanjoksubedi70@gmail.com has been copied to your clipboard.');
     setTimeout(() => setCopiedEmail(false), 3000);
   };
 
@@ -45,15 +44,6 @@ export const Contact: React.FC<ContactProps> = ({ onShowToast }) => {
     // Simulate reliable dispatch
     setTimeout(() => {
       setIsSubmitting(false);
-      try {
-        confetti({
-          particleCount: 80,
-          spread: 70,
-          origin: { y: 0.7 }
-        });
-      } catch {
-        // Safe fallback if confetti isn't supported
-      }
 
       onShowToast(
         'success',

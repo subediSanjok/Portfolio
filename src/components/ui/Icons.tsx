@@ -138,10 +138,69 @@ export const MySQLIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h
   </svg>
 );
 
+export const JavaIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h-6' }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none">
+    <path
+      d="M8.85 15.1s-1 .58.71.78c2.07.24 3.13.2 5.41-.23 0 0 .6.38 1.44.7-5.13 2.2-11.61-.12-7.56-1.25zM8.22 12.63s-1.12.83.59 1.01c2.22.23 3.97.25 7.01-.34 0 0 .42.42 1.07.65-6.19 1.81-13.09.14-8.67-1.32z"
+      fill="#5382A1"
+    />
+    <path
+      d="M12.91 9.04c1.27 1.46-.33 2.77-.33 2.77s3.22-1.66 1.74-3.75c-1.38-1.94-2.44-2.9 3.3-6.23 0 0-9 2.25-4.71 7.21z"
+      fill="#E76F00"
+    />
+    <path
+      d="M18.92 17.56s.74.61-.81 1.08c-2.95.89-12.27 1.16-14.86.04-.93-.4.82-.96 1.37-1.08.57-.12.9-.1.9-.1-1.03-.73-6.68 1.43-2.87 2.05 10.42 1.69 18.99-.76 16.27-1.99zM9.42 10.05s-4.76 1.13-1.68 1.54c1.3.17 3.88.13 6.29-.07 1.97-.17 3.95-.52 3.95-.52s-.69.3-1.2.64c-4.83 1.27-14.17.68-11.49-.62 2.28-1.1 4.13-.97 4.13-.97zM17.46 14.37c4.92-2.56 2.65-5.02 1.06-4.69-.39.08-.56.15-.56.15s.14-.23.42-.32c3.13-1.1 5.54 3.25-1.01 4.97 0 0 .08-.07.09-.11z"
+      fill="#5382A1"
+    />
+    <path
+      d="M14.78 1s2.72 2.72-2.58 6.91c-4.25 3.36-.97 5.27 0 7.46-2.48-2.24-4.3-4.21-3.08-6.05 1.8-2.69 6.76-4 5.66-8.32z"
+      fill="#E76F00"
+    />
+    <path
+      d="M9.75 21.84c4.72.3 11.98-.17 12.15-2.4 0 0-.33.85-3.9 1.52-4.03.76-9 .67-11.95.18 0 0 .6.5 3.7.7z"
+      fill="#5382A1"
+    />
+  </svg>
+);
+
+export const PHPIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h-6' }) => (
+  <svg className={className} viewBox="0 0 32 32" fill="none">
+    <ellipse cx="16" cy="16" rx="15" ry="9" fill="#777BB4" />
+    <text
+      x="16"
+      y="19.5"
+      textAnchor="middle"
+      fill="#FFFFFF"
+      fontSize="9.5"
+      fontWeight="800"
+      fontStyle="italic"
+      fontFamily="Arial, sans-serif"
+      letterSpacing="0.5"
+    >
+      php
+    </text>
+  </svg>
+);
+
+export const ThreeDIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h-6' }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="#2563EB" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 2.5L20.5 7.4v9.2L12 21.5 3.5 16.6V7.4L12 2.5z" fill="#EFF6FF" />
+    <path d="M12 2.5v9.2m0 0l8.5-4.3m-8.5 4.3L3.5 7.4m8.5 4.3v9.8" />
+  </svg>
+);
+
+export const DynamicsIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h-6' }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none">
+    <path d="M4 3.5L13.5 7v5L4 9V3.5z" fill="#002050" />
+    <path d="M4 20.5l9.5-3.5v-5L4 15v5.5z" fill="#0078D4" />
+    <path d="M13.5 7L20 9.5v8.5L13.5 17V7z" fill="#50E6FF" fillOpacity="0.9" />
+  </svg>
+);
+
 export const NexusLogo: React.FC<{ className?: string }> = ({ className = 'w-12 h-12' }) => (
   <div className={`bg-[#0f172a] rounded-xl flex flex-col items-center justify-center p-2 text-white border border-slate-700 shadow-sm ${className}`}>
     <span className="font-extrabold text-2xl tracking-tighter leading-none text-white">N</span>
-    <span className="text-[7px] font-bold tracking-widest text-slate-300 mt-1 uppercase">Nexus World</span>
+    <span className="text-[7px] font-bold tracking-widest text-slate-300 mt-1 uppercase">NexusIM</span>
   </div>
 );
 

@@ -2,39 +2,33 @@ import type { SkillItem } from '../types';
 
 export const skillsData: SkillItem[] = [
   // Frontend
-  { name: 'React', category: 'Frontend', proficiency: 'Advanced', description: 'Hooks, Context, Custom Hooks, Performance tuning, Suspense' },
-  { name: 'TypeScript', category: 'Frontend', proficiency: 'Advanced', description: 'Strict typing, Generics, Utility types, Interfaces' },
-  { name: 'JavaScript (ES6+)', category: 'Frontend', proficiency: 'Advanced', description: 'Async/await, Event loop, DOM manipulation, Closures' },
-  { name: 'HTML5 & Semantic Web', category: 'Frontend', proficiency: 'Advanced', description: 'Accessible structure, SEO metadata, ARIA attributes' },
-  { name: 'CSS3 & Tailwind CSS', category: 'Frontend', proficiency: 'Advanced', description: 'Custom design systems, Responsive grids, Animations, Glassmorphism' },
-  { name: 'Framer Motion', category: 'Frontend', proficiency: 'Proficient', description: 'Layout animations, Gestures, Spring physics, Scroll triggers' },
+  { name: 'React.js', category: 'Frontend', proficiency: 'Advanced', description: 'Interactive dashboards, component architecture, hooks, state management' },
+  { name: 'JavaScript (ES6+)', category: 'Frontend', proficiency: 'Advanced', description: 'Async/await, DOM manipulation, modular web development' },
+  { name: 'TypeScript', category: 'Frontend', proficiency: 'Advanced', description: 'Strict typing, generics, maintainable UI interfaces' },
+  { name: 'HTML5', category: 'Frontend', proficiency: 'Advanced', description: 'Semantic markup, accessibility, SEO structure' },
+  { name: 'CSS3', category: 'Frontend', proficiency: 'Advanced', description: 'Responsive layouts, Flexbox/Grid, transitions' },
+  { name: 'Tailwind CSS', category: 'Frontend', proficiency: 'Advanced', description: 'Utility-first design systems, responsive UI engineering' },
+  { name: 'WordPress & Elementor', category: 'Frontend', proficiency: 'Proficient', description: 'Custom websites with Elementor, HTML, CSS, and JavaScript' },
 
   // Backend
-  { name: 'Java', category: 'Backend', proficiency: 'Advanced', description: 'OOP principles, Collections, Multithreading, Streams' },
-  { name: 'Spring Boot', category: 'Backend', proficiency: 'Advanced', description: 'REST APIs, Microservices, Spring Security, Spring Cloud' },
-  { name: 'Python', category: 'Backend', proficiency: 'Advanced', description: 'Automation scripts, Watchdog daemons, File processing, FastAPI' },
-  { name: 'Node.js & Express', category: 'Backend', proficiency: 'Proficient', description: 'Async I/O, REST endpoints, Middleware, Authentication' },
-  { name: 'RESTful API Design', category: 'Backend', proficiency: 'Advanced', description: 'Standard HTTP codes, Rate limiting, OpenAPI/Swagger, JWT' },
-  { name: 'Microservices', category: 'Backend', proficiency: 'Proficient', description: 'Decoupled domain services, Service discovery, Circuit breakers' },
+  { name: 'Java', category: 'Backend', proficiency: 'Proficient', description: 'OOP, Spring Boot APIs, backend microservices' },
+  { name: 'Python', category: 'Backend', proficiency: 'Proficient', description: 'Automation tools, file organization, OCR/document processing' },
+  { name: 'PHP', category: 'Backend', proficiency: 'Proficient', description: 'Dynamic web pages and front-end template integration' },
+  { name: 'Dynamics 365 (AL)', category: 'Backend', proficiency: 'Proficient', description: 'Microsoft Dynamics 365 Business Central reports, user profiles, AL exports' },
 
   // Database
-  { name: 'MySQL', category: 'Database', proficiency: 'Advanced', description: 'Relational schema design, Indexing, Complex queries, Transactions' },
-  { name: 'PostgreSQL', category: 'Database', proficiency: 'Proficient', description: 'ACID compliance, JSONB queries, Constraints, Foreign keys' },
-  { name: 'MongoDB', category: 'Database', proficiency: 'Proficient', description: 'Document stores, Aggregation pipeline, Mongoose ODM' },
-  { name: 'Hibernate / JPA', category: 'Database', proficiency: 'Advanced', description: 'Entity mapping, Lazy loading, Criteria API, Query optimization' },
+  { name: 'MySQL', category: 'Database', proficiency: 'Proficient', description: 'Relational schema design, queries, and application persistence' },
+  { name: 'PostgreSQL', category: 'Database', proficiency: 'Proficient', description: 'ACID-compliant databases for microservices' },
 
   // Cloud & Tools
-  { name: 'Git & GitHub', category: 'Cloud & Tools', proficiency: 'Advanced', description: 'Branching workflows, PR reviews, CI/CD Actions, Release tagging' },
-  { name: 'Docker', category: 'Cloud & Tools', proficiency: 'Proficient', description: 'Dockerfile multi-stage builds, Docker Compose containerization' },
-  { name: 'Postman', category: 'Cloud & Tools', proficiency: 'Advanced', description: 'Automated test collections, Environment variables, Mock servers' },
-  { name: 'VS Code & JetBrains', category: 'Cloud & Tools', proficiency: 'Advanced', description: 'Debugging workflows, Profiling, Refactoring tools' },
-  { name: 'npm / Vite', category: 'Cloud & Tools', proficiency: 'Advanced', description: 'Build pipeline optimization, Bundle analysis, Package management' },
+  { name: 'Git & GitHub', category: 'Cloud & Tools', proficiency: 'Advanced', description: 'Version control, branching workflows, collaborative repositories' },
+  { name: 'Docker', category: 'Cloud & Tools', proficiency: 'Proficient', description: 'Containerized development and multi-service orchestration' },
 
-  // Specialty & Interactive
-  { name: 'Three.js / 3D Canvas', category: 'Specialty', proficiency: 'Proficient', description: '3D rack & data-center visualization, Scene graphs, Shaders' },
-  { name: 'Desktop Automation', category: 'Specialty', proficiency: 'Advanced', description: 'File system event monitors, OS task batching, Shell scripting' },
-  { name: 'Document AI / OCR', category: 'Specialty', proficiency: 'Proficient', description: 'Tesseract OCR, OpenCV image cleanup, NLP regex entity parsers' },
-  { name: 'Web Performance & CWV', category: 'Specialty', proficiency: 'Advanced', description: 'LCP/INP/CLS tuning, Asset compression, Tree shaking, Lazy loading' }
+  // Specialty & Soft Skills
+  { name: '2D/3D Data Center Modeling', category: 'Specialty', proficiency: 'Advanced', description: 'Interactive racks, sensors, equipment inspection, and cross-connect cable mapping' },
+  { name: 'SCADA UI Systems', category: 'Specialty', proficiency: 'Proficient', description: 'Industrial equipment and sensor monitoring interfaces' },
+  { name: '3D Designing', category: 'Specialty', proficiency: 'Proficient', description: 'Web-based 3D visual layouts and interactive spatial models' },
+  { name: 'Communication & Teamwork', category: 'Specialty', proficiency: 'Advanced', description: 'Cross-functional collaboration; fluent in Nepali and working proficiency in English' }
 ];
 
 export const skillCategories = ['All', 'Frontend', 'Backend', 'Database', 'Cloud & Tools', 'Specialty'] as const;

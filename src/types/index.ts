@@ -24,12 +24,22 @@ export interface ExperienceItem {
   company: string;
   role: string;
   period: string;
+  duration?: string;
   location: string;
   type: string;
   description: string;
   responsibilities: string[];
-  achievements: string[];
+  achievements?: string[];
   technologies: string[];
+}
+
+export interface EducationItem {
+  id: string;
+  level: string;
+  degree: string;
+  institution: string;
+  board: string;
+  period: string;
 }
 
 export interface SkillItem {

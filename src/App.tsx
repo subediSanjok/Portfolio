@@ -1,7 +1,8 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/hero/Hero';
 import { About } from './components/about/About';
+import { Experience } from './components/experience/Experience';
 import { SkillsMatrix } from './components/skills/SkillsMatrix';
 import { ProjectsSection } from './components/projects/ProjectsSection';
 import { Footer } from './components/layout/Footer';
@@ -12,13 +13,22 @@ export function App() {
   const [activeSection, setActiveSection] = useState<string>('hero');
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
 
-  const dismissToast = (id: string) => {
+  const dismissToast = useCallback((id: string) => {
     setToasts((prev) => prev.filter((t) => t.id !== id));
-  };
+  }, []);
+
+  const showToast = useCallback(
+    (type: ToastMessage['type'], title: string, message: string) => {
+      const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+      setToasts((prev) => [...prev, { id, type, title, message }]);
+      setTimeout(() => dismissToast(id), 3500);
+    },
+    [dismissToast]
+  );
 
   // IntersectionObserver to track active section in viewport
   useEffect(() => {
-    const sectionIds = ['hero', 'about', 'projects', 'experience', 'skills', 'contact'];
+    const sectionIds = ['hero', 'about', 'experience', 'skills', 'projects', 'contact'];
     const observers: IntersectionObserver[] = [];
 
     sectionIds.forEach((id) => {
@@ -54,12 +64,13 @@ export function App() {
       <main>
         <Hero />
         <About />
+        <Experience />
         <SkillsMatrix />
         <ProjectsSection />
       </main>
 
       {/* Footer CTA & Copyright */}
-      <Footer />
+      <Footer onShowToast={showToast} />
 
       {/* Toast Notification Layer */}
       <Toast toasts={toasts} onDismiss={dismissToast} />

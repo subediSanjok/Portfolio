@@ -8,47 +8,42 @@ import type { Project } from '../../types';
 export const ProjectsSection: React.FC = () => {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
 
-  // Projects displayed directly matching the reference UI
   const featuredProjects = [
     {
-      id: 'file-organizer',
+      id: 'automated-desktop-file-organizer',
       title: 'Automated Desktop & Downloads File Organizer',
       description:
-        'A Python application that continuously monitors your desktop and downloads folder, automatically organizes files into categorized folders with a GUI and undo/revert support.',
+        'A Python application that continuously monitors your desktop and downloads folder, automatically organizing files into categorized folders using event-driven rules.',
       image: '/images/file-organizer.jpg',
-      tags: ['Python', 'GUI', 'File System'],
-      githubUrl: 'https://github.com/subediSanjok',
-      liveUrl: 'https://github.com/subediSanjok',
-      fullProject: projectsData.find((p) => p.id === 'desktop-organizer') || projectsData[0],
+      tags: ['Python', 'Watchdog', 'Automation'],
+      fullProject: projectsData.find((p) => p.id === 'automated-desktop-file-organizer'),
     },
     {
-      id: 'doc-processor',
+      id: 'intelligent-document-processor',
       title: 'Intelligent Document Processor',
       description:
-        'A Python-based tool that extracts and processes information from various document types (PDF, images, etc.) using intelligent techniques like OCR and text analysis.',
+        'A Python-based tool that extracts and processes structured information from PDFs, scans, and images using OCR and text analysis techniques.',
       image: '/images/doc-processor.jpg',
-      tags: ['Python'],
-      githubUrl: 'https://github.com/subediSanjok',
-      liveUrl: 'https://github.com/subediSanjok',
-      fullProject: projectsData.find((p) => p.id === 'doc-processor') || projectsData[1],
+      tags: ['Python', 'OCR', 'NLP'],
+      fullProject: projectsData.find((p) => p.id === 'intelligent-document-processor'),
     },
     {
-      id: 'microservices',
-      title: 'Ecommerve Microservices',
+      id: 'ecommerce-microservices',
+      title: 'E-Commerce Microservices',
       description:
-        'A scalable e-commerce platform built with microservices architecture using modern web technologies and JavaScript.',
+        'A distributed e-commerce backend architecture built with Java, Spring Boot, Spring Cloud, PostgreSQL, and Docker Compose.',
       image: '/images/microservices.jpg',
-      tags: ['JavaScript', 'Node.js', 'Microservices'],
-      githubUrl: 'https://github.com/subediSanjok',
-      liveUrl: 'https://github.com/subediSanjok',
-      fullProject: projectsData.find((p) => p.id === 'microservices-app') || projectsData[2],
+      tags: ['Java', 'Spring Boot', 'Microservices'],
+      fullProject: projectsData.find((p) => p.id === 'ecommerce-microservices'),
     },
   ];
 
   return (
-    <section id="projects" className="py-20 bg-white text-slate-900 border-b border-slate-100">
+    <section
+      id="projects"
+      className="py-20 bg-[#f8fafc] text-slate-900 border-b border-slate-100 scroll-mt-20"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div className="space-y-2">
@@ -152,7 +147,6 @@ export const ProjectsSection: React.FC = () => {
             <ArrowRight className="w-3.5 h-3.5" />
           </a>
         </div>
-
       </div>
 
       {/* Interactive Project Modal */}
