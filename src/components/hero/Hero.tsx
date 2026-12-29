@@ -3,10 +3,22 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, VSCodeIcon } from '../ui/Icons';
 
-export const Hero: React.FC = () => {
+interface HeroProps {
+  onNavigate?: (sectionId: string) => void;
+}
+
+export const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
+  const handleProjectsClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
+    }
+    e.preventDefault();
+    onNavigate?.('projects');
+  };
+
   return (
     <section
-      id="hero"
+      id="home"
       className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden bg-gradient-to-b from-[#060c18] via-[#091328] to-[#0d1b38] text-white"
     >
       {/* Background ambient lighting */}
@@ -52,7 +64,8 @@ export const Hero: React.FC = () => {
               className="flex flex-wrap items-center gap-4 pt-2"
             >
               <a
-                href="#projects"
+                href="/projects"
+                onClick={handleProjectsClick}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-lg shadow-blue-600/30 hover:shadow-blue-600/50 hover:-translate-y-0.5"
               >
                 <span>View My Projects</span>
@@ -96,7 +109,8 @@ export const Hero: React.FC = () => {
                 <LinkedinIcon className="w-4 h-4" />
               </a>
               <a
-                href="#projects"
+                href="/projects"
+                onClick={handleProjectsClick}
                 className="w-10 h-10 rounded-full bg-slate-900/80 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-sky-400 hover:border-sky-400 hover:bg-slate-800 transition-all"
                 aria-label="VS Code / Projects"
               >
@@ -150,6 +164,8 @@ export const Hero: React.FC = () => {
                   <img
                     src="/images/avatar.jpg"
                     alt="Sanjok Subedi - Mid-Level React Developer"
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover object-[50%_20%] scale-105 hover:scale-110 transition-transform duration-500"
                   />
                   {/* Subtle inner shadow overlay */}

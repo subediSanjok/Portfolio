@@ -4,7 +4,7 @@ import { NexusLogo } from '../ui/Icons';
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="py-20 bg-white text-slate-900 border-b border-slate-100">
+    <section id="about" className="py-20 bg-white text-slate-900 border-b border-slate-100 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: About Me */}

@@ -4,9 +4,10 @@ import { GithubIcon } from '../ui/Icons';
 
 interface NavbarProps {
   activeSection: string;
+  onNavigate: (sectionId: string) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
+export const Navbar: React.FC<NavbarProps> = ({ activeSection, onNavigate }) => {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -19,13 +20,22 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Contact', href: '#contact' },
+    { id: 'home', name: 'Home', href: '/home' },
+    { id: 'about', name: 'About', href: '/about' },
+    { id: 'experience', name: 'Experience', href: '/experience' },
+    { id: 'skills', name: 'Skills', href: '/skills' },
+    { id: 'projects', name: 'Projects', href: '/projects' },
+    { id: 'contact', name: 'Contact', href: '/contact' },
   ];
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
+      return;
+    }
+    e.preventDefault();
+    onNavigate(id);
+    setMobileMenuOpen(false);
+  };
 
   return (
     <header
@@ -39,7 +49,8 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
         <div className="flex items-center justify-between">
           {/* Logo / Brand */}
           <a
-            href="#hero"
+            href="/home"
+            onClick={(e) => handleNavClick(e, 'home')}
             className="flex items-center gap-3 text-white group cursor-pointer"
           >
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-sky-400 flex items-center justify-center font-extrabold text-white text-lg tracking-tight shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform">
@@ -53,12 +64,12 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-7">
             {navLinks.map((link) => {
-              const targetId = link.href.substring(1);
-              const isActive = activeSection === targetId;
+              const isActive = activeSection === link.id;
               return (
                 <a
-                  key={link.name}
+                  key={link.id}
                   href={link.href}
+                  onClick={(e) => handleNavClick(e, link.id)}
                   className={`text-sm font-medium transition-all duration-200 relative py-1 ${
                     isActive
                       ? 'text-sky-400 font-semibold'
@@ -114,13 +125,12 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
         <div className="md:hidden bg-[#070e1c]/95 border-b border-slate-800 px-4 pt-3 pb-6 space-y-2 backdrop-blur-xl">
           <div className="flex flex-col space-y-1">
             {navLinks.map((link) => {
-              const targetId = link.href.substring(1);
-              const isActive = activeSection === targetId;
+              const isActive = activeSection === link.id;
               return (
                 <a
-                  key={link.name}
+                  key={link.id}
                   href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleNavClick(e, link.id)}
                   className={`px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${
                     isActive
                       ? 'bg-sky-500/20 text-sky-400 border border-sky-500/30'
